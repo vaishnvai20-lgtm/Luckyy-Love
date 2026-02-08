@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Love Story</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+body{
+  margin:0;
+  font-family:Poppins, sans-serif;
+  background:linear-gradient(135deg,#ffd1dc,#ffe4ec);
+  color:#333;
+}
+header{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  text-align:center;
+}
+header h1{
+  font-family:Pacifico,cursive;
+  font-size:3rem;
+  color:#fff;
+}
+header p{color:#fff;font-size:1.2rem;}
+section{
+  padding:60px 20px;
+  max-width:900px;
+  margin:auto;
+}
+.card{
+  background:#fff;
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+  margin-bottom:40px;
+}
+h2{
+  text-align:center;
+  color:#ff7aa2;
+}
+.gallery img{
+  width:100%;
+  border-radius:15px;
+  margin-top:15px;
+}
+.love-list li{margin:8px 0;}
+footer{
+  text-align:center;
+  padding:30px;
+  background:#ff7aa2;
+  color:white;
+}
+button{
+  background:#ff7aa2;
+  border:none;
+  padding:12px 25px;
+  border-radius:30px;
+  color:white;
+  font-size:1rem;
+}
+</style>
+</head>
+<body><header>
+  <h1>Vaishnavi ❤️ Lucky</h1>
+  <p>"Together is my favorite place to be."</p>
+  <button onclick="document.getElementById('story').scrollIntoView()">Enter</button>
+<audio id="bgmusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div style="text-align:center; margin-top:20px;">
+<button onclick="document.getElementById('bgmusic').play()">
+▶ Play Music
+</button>
+</div>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+</header><section id="story">
+<div class="card">
+<h2>Our Story</h2>
+<p>From the moment we first talked, something felt different. What started as a simple conversation slowly turned into comfort, trust, and love. Every day with you feels like a beautiful chapter of our story, and I’m so grateful that I get to walk this journey with you, Lucky.</p>
+</div>
+</section><section>
+<div class="card">
+<h2>Why I Love You</h2>
+<ul class="love-list">
+<li>You make my bad days better</li>
+<li>You care about me genuinely</li>
+<li>You respect my feelings</li>
+<li>You always motivate me</li>
+<li>You make me laugh without trying</li>
+<li>You are my safe place</li>
+<li>You believe in me</li>
+<li>You make me smile</li>
+<li>You support me</li>
+<li>You understand me</li>
+<li>You are my safe place</li>
+</ul>
+</div>
+</section><section>
+<div class="card gallery">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;">
+<h2>Memories</h2>
+<p>Add your favorite photos here:</p>
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+</div>
+</div>
+</section><section>
+<div class="card">
+<h2>Valentine Week Surprises</h2>
+<p>Each day I have something special for you, straight from my heart 💝</p>
+<ul>
+<li>Rose Day 🌹</li>
+<li>Propose Day 💍</li>
+<li>Chocolate Day 🍫</li>
+<li>Teddy Day 🧸</li>
+<li>Promise Day 🤞</li>
+<li>Kiss Day 💋</li>
+<li>Valentine's Day ❤️</li>
+</ul>
+</div>
+</section><section>
+<div class="card">
+<h2>Love Letter</h2>
+<p>My dear Lucky,<br><br>I don’t know how to put into words how much you mean to me, but I’ll try. You are not just my boyfriend, you are my best friend, my comfort, and my biggest blessing. With you, I feel understood, loved, and safe. I promise to stand by you, support your dreams, and love you a little more every single day. You are my today, my tomorrow, and my forever. ❤️</p>
+</div>
+</section><footer>
+  <p>Forever Yours, Vaishnavi 💕<br>Happy Valentine’s Week, Lucky 🥰</p>
+</footer><!-- Floating Hearts --><div class="hearts"></div><!-- Hidden Surprise Button --><div style="text-align:center; margin-bottom:40px;">
+<button onclick="document.getElementById('surprise').scrollIntoView()">Tap for Surprise 💖</button>
+</div><section id="valentine">
+<div class="card">
+<h2>Valentine's Week Messages</h2>
+<ul>
+<li>🌹 Rose Day – You are the most beautiful flower in my life.</li>
+<li>💍 Propose Day – I choose you today and always.</li>
+<li>🍫 Chocolate Day – You make my life sweeter.</li>
+<li>🧸 Teddy Day – My favorite place is in your arms.</li>
+<li>🤞 Promise Day – I promise to love you forever.</li>
+<li>💋 Kiss Day – Sending you infinite kisses.</li>
+<li>❤️ Valentine’s Day – You are my forever.</li>
+</ul>
+</div>
+</section><section>
+<div class="card">
+<h2>More Reasons I Love You</h2>
+<ul class="love-list">
+<li>Your smile melts my heart</li>
+<li>You listen to me</li>
+<li>You make me feel special</li>
+<li>You stand by me</li>
+<li>You are my happiness</li>
+</ul>
+</div>
+</section><section id="surprise">
+<div class="card">
+<h2>Surprise Message 🎁</h2>
+<p>Lucky, you are the best thing that ever happened to me. I love you more than words can express. Always yours. ❤️</p>
+</div>
+</section><style>
+.hearts::before{
+  content:"💗 💖 💕 💞 💓";
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  text-align:center;
+  animation:float 5s infinite;
+}
+@keyframes float{
+  0%{transform:translateY(0);}
+  100%{transform:translateY(100vh);}
+}
+</style></body>
+</html>
